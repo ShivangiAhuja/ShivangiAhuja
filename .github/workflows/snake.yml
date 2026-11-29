@@ -4,6 +4,13 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+
+concurrency:
+  group: contribution-snake
 
 jobs:
   build:
@@ -16,7 +23,8 @@ jobs:
         with:
           github_user_name: ShivangiAhuja
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23f48fb1&color_dots=%23ebedf0,%23ffd6e8,%23ffb3d9,%23ff80c8,%23ff4db8
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23a3497d&color_dots=%23eee5f4,%23f5cdbd,%23e9acc9,%23c58fbe,%2392679e
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23d9c0ff&color_dots=%23302641,%23704d77,%23a875a3,%23d99ebd,%23f4c8b8
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: output

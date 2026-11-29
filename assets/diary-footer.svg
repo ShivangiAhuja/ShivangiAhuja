@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="72" viewBox="0 0 860 72">
+  <defs>
+    <linearGradient id="paper">
+      <stop stop-color="#f8d5e5"/>
+      <stop offset=".5" stop-color="#fff2e3"/>
+      <stop offset="1" stop-color="#eadbf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="12" width="842" height="54" rx="20" fill="url(#paper)" stroke="#bd91b0" stroke-width="1.5"/>
+  <rect x="22" y="22" width="816" height="34" rx="12" fill="none" stroke="#b489a7" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <path d="M58 40c100 0 154-15 203-11 41 3 66 19 121 15m96 0c55 4 80-12 121-15 49-4 103 11 203 11" fill="none" stroke="#ad749c" stroke-width="1.5" stroke-linecap="round"/>
+  <g fill="#9e5d8b">
+    <path d="M306 19c.7 5 2 6.3 7 7-5 .7-6.3 2-7 7-.7-5-2-6.3-7-7 5-.7 6.3-2 7-7Zm248 24c.7 5 2 6.3 7 7-5 .7-6.3 2-7 7-.7-5-2-6.3-7-7 5-.7 6.3-2 7-7Z"/>
+    <circle cx="330" cy="49" r="2"/>
+    <circle cx="530" cy="28" r="2"/>
+  </g>
+  <g transform="translate(430 33)" stroke="#a66b99" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M-4 3c-7 7-10 14-10 21l-5-4-7 2C-22 12-16 6-9 0m13 3c7 7 10 14 10 21l5-4 7 2C22 12 16 6 9 0" fill="#efc5df"/>
+    <path d="M-4-3c-10-10-23-14-23-4 0 5-1 10 3 12 5 3 14-.5 20-4m8-4c10-10 23-14 23-4 0 5 1 10-3 12-5 3-14-.5-20-4" fill="#f4cde2"/>
+    <rect x="-5" y="-5" width="10" height="9" rx="3" fill="#f8e0ed"/>
+  </g>
+</svg>
