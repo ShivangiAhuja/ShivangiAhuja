@@ -64,7 +64,7 @@ Worked on enterprise CRM/ERP applications and **X-Bridge Field Service Managemen
 ## Contribution garden
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ShivangiAhuja&amp;background=45,FFF6EA,F8D9E7,E9DEF8&amp;border=C998B0&amp;stroke=C998B0&amp;ring=B9678D&amp;fire=783858&amp;currStreakNum=4B2C4E&amp;sideNums=4B2C4E&amp;currStreakLabel=783858&amp;sideLabels=4B2C4E&amp;dates=714962&amp;border_radius=14&amp;card_width=432&amp;card_height=170&amp;short_numbers=true&amp;disable_animations=true&amp;timezone=Asia%2FKolkata" width="432" alt="GitHub contribution total, current streak, and longest streak">
+  <img src="https://raw.githubusercontent.com/ShivangiAhuja/ShivangiAhuja/output/github-contribution-stats.svg" width="420" alt="Past year on GitHub with total contributions, active days, and longest streak">
 </p>
 
 <p align="center">

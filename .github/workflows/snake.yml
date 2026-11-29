@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/snake.yml
+      - .github/scripts/render-contribution-stats.py
 
 concurrency:
   group: contribution-snake
@@ -25,7 +26,31 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23a24d7d&color_dots=%23eee6f7,%23f6dbcb,%23efaec8,%23bf91ce,%23946498
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23d5bbf4&color_dots=%23332746,%23705078,%23ac7cbb,%23e7abc7,%23f6dbcb
+      - name: Render contribution statistics
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql \
+            -f login="$GITHUB_REPOSITORY_OWNER" \
+            -f query='
+              query($login: String!) {
+                user(login: $login) {
+                  contributionsCollection {
+                    contributionCalendar {
+                      totalContributions
+                      weeks { contributionDays { contributionCount } }
+                    }
+                  }
+                }
+              }' \
+            --jq '.data.user.contributionsCollection.contributionCalendar' \
+            | python3 .github/scripts/render-contribution-stats.py > "$RUNNER_TEMP/github-contribution-stats.svg"
+          mv "$RUNNER_TEMP/github-contribution-stats.svg" dist/
+
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: output
           folder: dist
+          clean-exclude: github-contribution-stats.svg
