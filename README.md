@@ -1,79 +1,100 @@
-<h1 align="center">
-  <img src="assets/diary-header.svg" width="100%" alt="Shivangi Ahuja’s developer diary">
-</h1>
-
-<p align="center"><strong>Backend Development · Software Engineering · AI/ML · Generative AI</strong></p>
-
-Hi, I’m Shivangi! I’m a final-year **B.Tech Computer Science and Engineering** student specializing in **AI/ML** at **Bennett University**.
-
-**Open to paid internships and entry-level technical roles.**
-
 <p align="center">
-  <a href="mailto:shivangiahuja2210@gmail.com">
-    <img src="assets/gmail.svg" width="108" height="32" alt="Gmail"><br>
-    shivangiahuja2210@gmail.com
-  </a>
-</p>
-
-<p align="center"><img src="assets/sparkle-line.svg" width="420" alt=""></p>
-
-## Featured projects
-
-### [Student Buddy](https://github.com/ShivangiAhuja/Student-Buddy)
-
-A full-stack AI coding assistant for LeetCode. It gives progressive hints, explains solutions, helps debug code, and saves conversations so you can pick up where you left off. I built the Chrome extension and connected it to a Django REST Framework backend with JWT authentication and Groq API integration. Automated tests cover backend behavior.
-
-### [Facial Emotion Recognition](https://github.com/ShivangiAhuja/Facial-Emotion-Recognition)
-
-A computer vision and machine learning project that classifies facial expressions. I used Python and OpenCV for image preprocessing, extracted HOG and LBP features, and experimented with SVM and artificial neural network models.
-
-[Explore all my repositories ↗](https://github.com/ShivangiAhuja?tab=repositories)
-
-## Experience
-
-**Software Development Internship · TIG Tools & Automation Pvt. Ltd.**
-
-Worked on enterprise CRM/ERP applications and **X-Bridge Field Service Management** using Python, Django REST Framework, Django ORM, and PostgreSQL. I tested REST APIs with Postman, worked on database migrations, debugged application issues, and contributed to ServiceNow integration.
-
-## Developer toolkit
-
-<p align="left">
-  <img src="assets/toolkit/python.svg" width="86" height="28" alt="Python">
-  <img src="assets/toolkit/cpp.svg" width="65" height="28" alt="C++">
-  <img src="assets/toolkit/javascript.svg" width="106" height="28" alt="JavaScript">
-  <img src="assets/toolkit/django.svg" width="78" height="28" alt="Django">
-  <img src="assets/toolkit/postgresql.svg" width="101" height="28" alt="PostgreSQL">
-  <img src="assets/toolkit/opencv.svg" width="82" height="28" alt="OpenCV">
-</p>
-
-- **Languages and web** · SQL, HTML, CSS, AJAX
-- **Backend and databases** · Django REST Framework, Django ORM, REST APIs, JWT authentication, SQLite
-- **AI and computer vision** · scikit-learn, NumPy, Groq API integration
-- **Tools and platforms** · Postman, Git, GitHub, VS Code, Chrome extension development
-- **CS foundations** · Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
-- **Currently exploring** · React, system design for scalable backends, and LLM-powered applications
-
-<p align="center"><img src="assets/sparkle-line.svg" width="420" alt=""></p>
-
-## Little wins
-
-- **Top 5%** in NPTEL’s *AI for Management* course
-- Earned **5 LeetCode badges**, including the **100 Days Badge**
-- **Top 50 of 600+ teams** at the SmartBU Hackathon
-
-## Contribution garden
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ShivangiAhuja/ShivangiAhuja/output/github-contribution-stats.svg" width="420" alt="Past year on GitHub with total contributions, active days, and longest streak">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=FFB6C1&text=Shivangi%20Ahuja%20👑&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShivangiAhuja/ShivangiAhuja/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/ShivangiAhuja/ShivangiAhuja/output/github-contribution-grid-snake.svg" width="100%" alt="An animated snake winding through my GitHub contribution calendar">
-  </picture>
+  <b>AI Engineer • Full Stack Builder • Tech Explorer</b>
 </p>
 
-<p align="center"><em>Soft heart, strong logic, endless curiosity.</em></p>
+<p align="center">
+  Designing intelligent systems with elegance & logic ✨
+</p>
 
-<p align="center"><img src="assets/diary-footer.svg" width="100%" alt=""></p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=F472B6&center=true&vCenter=true&width=600&lines=AI+%26+Software+Developer;Frontend+Enthusiast;LLM+Explorer;Building+with+Logic+%26+Elegance+🌸" />
+</p>
+
+
+---
+
+## 🌸 About Me
+
+🎓 B.Tech CSE (AI/ML) — Bennett University  
+💗 Passionate about AI-powered systems, scalable architecture & modern frontend  
+🚀 Strong believer in learning by building real-world impact  
+
+I don’t just write code — I design experiences and engineer solutions.
+
+---
+
+## 👩‍💻 Currently
+
+🌷 Building AI-powered & web-based applications  
+⚡ Exploring advanced React & backend system design  
+🧠 Deep diving into scalable architecture & production-grade coding  
+🎀 Experimenting with LLM integrations & developer tools  
+
+---
+
+# 🐍 Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ShivangiAhuja/ShivangiAhuja/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
+# 💻 Tech Stack
+
+### 👩‍💻 Languages
+![C](https://img.shields.io/badge/C-ff69b4?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-ff69b4?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ff69b4?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-ff69b4?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ff69b4?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-ff69b4?style=for-the-badge&logo=typescript&logoColor=white)
+
+### 🌐 Frontend
+![React](https://img.shields.io/badge/React-ff9ff3?style=for-the-badge&logo=react&logoColor=white)
+![Next JS](https://img.shields.io/badge/NextJS-ff9ff3?style=for-the-badge&logo=next.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-ff9ff3?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-ff9ff3?style=for-the-badge&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-ff9ff3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### 🔧 Backend & Databases
+![NodeJS](https://img.shields.io/badge/NodeJS-ffb6c1?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-ffb6c1?style=for-the-badge&logo=nestjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-ffb6c1?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-ffb6c1?style=for-the-badge&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-ffc0cb?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-ffc0cb?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-ffc0cb?style=for-the-badge&logo=firebase&logoColor=white)
+
+### 🤖 AI / ML
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ff9ff3?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-ff9ff3?style=for-the-badge&logo=PyTorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-ff9ff3?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-ff9ff3?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ShivangiAhuja&theme=radical&hide_border=true"/>
+</p>
+
+
+---
+
+## ✨ Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"/>
+</p>
+
+---
+
+<p align="center">
+  🌷 Code like a queen. Build like an engineer. Think like an architect. 👑
+</p>
