@@ -2,19 +2,24 @@
   <title id="title">Shivangi Ahuja’s developer diary</title>
   <defs>
     <linearGradient id="cover" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#f9dce8"/>
-      <stop offset=".48" stop-color="#fff6ee"/>
-      <stop offset="1" stop-color="#eadcf8"/>
+      <stop stop-color="#f8d9e7"/>
+      <stop offset=".48" stop-color="#fff6ea"/>
+      <stop offset="1" stop-color="#e9def8"/>
     </linearGradient>
     <linearGradient id="ribbon" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#f7c4db"/>
-      <stop offset="1" stop-color="#e1b7ed"/>
+      <stop stop-color="#efaec8"/>
+      <stop offset="1" stop-color="#d5bbf4"/>
     </linearGradient>
     <path id="star" d="M0-12C1.3-4 4-1.3 12 0 4 1.3 1.3 4 0 12-1.3 4-4 1.3-12 0-4-1.3-1.3-4 0-12Z"/>
+    <g id="flower" fill="#fff6ea" stroke="#b278a1" stroke-width="1.2">
+      <path d="M0-3C-6-10-11-3-5 0c-6 3-1 10 5 3 6 7 11 0 5-3 6-3 1-10-5-3Z"/>
+      <circle r="2" fill="#efaec8"/>
+    </g>
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .twinkle { animation: twinkle 1.6s ease-in-out 2; }
+      .twinkle { animation: twinkle 1.35s ease-in-out 2; }
+      .twinkle-late { animation-delay: .25s; }
     }
     @keyframes twinkle {
       0%, 100% { opacity: 1; }
@@ -23,9 +28,9 @@
   </style>
 
   <!-- Notebook cover and the edge of its paper. -->
-  <rect x="19" y="16" width="831" height="221" rx="29" fill="#dec5e5"/>
-  <rect x="14" y="10" width="831" height="221" rx="29" fill="#f8d6df" stroke="#bc92b1" stroke-width="1.5"/>
-  <rect x="9" y="5" width="831" height="221" rx="29" fill="url(#cover)" stroke="#bc92b1" stroke-width="1.5"/>
+  <rect x="19" y="16" width="831" height="221" rx="29" fill="#e9def8"/>
+  <rect x="14" y="10" width="831" height="221" rx="29" fill="#f6dbcb" stroke="#c998b0" stroke-width="1.5"/>
+  <rect x="9" y="5" width="831" height="221" rx="29" fill="url(#cover)" stroke="#c998b0" stroke-width="1.5"/>
   <rect x="25" y="20" width="799" height="191" rx="19" fill="none" stroke="#b489aa" stroke-dasharray="2 5" stroke-linecap="round"/>
   <path d="M55 40v151" fill="none" stroke="#c491ae" opacity=".55"/>
   <g fill="#be8cab">
@@ -36,7 +41,7 @@
 
   <!-- A little coding stamp and scattered ink stars. -->
   <g transform="translate(124 126) rotate(-12)">
-    <rect x="-38" y="-29" width="76" height="59" rx="13" fill="#fff7ee" stroke="#b883a7" stroke-width="1.5"/>
+    <rect x="-38" y="-29" width="76" height="59" rx="13" fill="#fff6ea" stroke="#b883a7" stroke-width="1.5"/>
     <rect x="-32" y="-23" width="64" height="47" rx="9" fill="none" stroke="#c9a4ba" stroke-dasharray="2 3"/>
     <path d="m-13-6-8 6 8 6m26-12 8 6-8 6M4-10-4 10" fill="none" stroke="#835278" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
@@ -45,9 +50,11 @@
     <use href="#star" transform="translate(89 78) scale(.45)"/>
     <use href="#star" transform="translate(185 160) scale(.5)"/>
     <use href="#star" transform="translate(704 73) scale(.55)"/>
-    <use href="#star" x="775" y="170" class="twinkle"/>
+    <use href="#star" x="775" y="170" class="twinkle twinkle-late"/>
     <use href="#star" transform="translate(798 125) scale(.45)"/>
   </g>
+  <use href="#flower" x="98" y="171"/>
+  <use href="#flower" transform="translate(770 72) scale(.8)"/>
   <g fill="#9e5d8b" opacity=".65">
     <circle cx="95" cy="177" r="2.5"/>
     <circle cx="163" cy="169" r="2"/>
@@ -63,8 +70,8 @@
     <rect x="-7" y="-6" width="14" height="13" rx="4.5" fill="#f8d8e7"/>
   </g>
 
-  <rect x="319" y="45" width="222" height="31" rx="15.5" fill="#f1dcef" stroke="#c89cbb"/>
-  <text x="430" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" letter-spacing="2.8" fill="#684361">DEVELOPER DIARY</text>
+  <rect x="313" y="45" width="234" height="31" rx="15.5" fill="#e9def8" stroke="#c998b0"/>
+  <text x="430" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="bold" letter-spacing="2.8" fill="#783858">DEVELOPER DIARY</text>
   <text x="430" y="145" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="bold" letter-spacing="-2.3" fill="#4b2c4e">Shivangi Ahuja</text>
 
   <path d="M342 177h69m38 0h69" fill="none" stroke="#ad769f" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1 4"/>

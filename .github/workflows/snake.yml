@@ -23,8 +23,8 @@ jobs:
         with:
           github_user_name: ShivangiAhuja
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23a3497d&color_dots=%23eee5f4,%23f5cdbd,%23e9acc9,%23c58fbe,%2392679e
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23d9c0ff&color_dots=%23302641,%23704d77,%23a875a3,%23d99ebd,%23f4c8b8
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%23a24d7d&color_dots=%23eee6f7,%23f6dbcb,%23efaec8,%23bf91ce,%23946498
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23d5bbf4&color_dots=%23332746,%23705078,%23ac7cbb,%23e7abc7,%23f6dbcb
       - uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: output

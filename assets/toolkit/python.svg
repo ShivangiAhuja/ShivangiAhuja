@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="28" viewBox="0 0 86 28">
+  <rect x="1" y="2" width="84" height="24" rx="12" fill="#f8d9e7" stroke="#b9678d"/>
+  <path d="M14 8c.6 4 2 5.4 6 6-4 .6-5.4 2-6 6-.6-4-2-5.4-6-6 4-.6 5.4-2 6-6Z" fill="#b9678d"/>
+  <text x="27" y="18.5" fill="#4b2c4e" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Python</text>
+</svg>
