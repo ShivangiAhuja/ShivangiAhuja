@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130" role="img">
-  <title>Past year on GitHub with 133 contributions, 48 active days, and a longest streak of 5 days</title>
+  <title>Past year on GitHub with 133 contributions, 46 active days, and a longest streak of 5 days</title>
   <defs>
     <linearGradient id="paper">
       <stop stop-color="#fff6ea"/>
@@ -14,7 +14,7 @@
     <text x="210" y="30" fill="#783858" font-size="12" font-weight="700" letter-spacing="1.5">PAST YEAR ON GITHUB</text>
     <g fill="#4b2c4e" font-size="29" font-weight="700">
       <text x="70" y="76">133</text>
-      <text x="210" y="76">48</text>
+      <text x="210" y="76">46</text>
       <text x="350" y="76">5</text>
     </g>
     <g fill="#783858" font-size="14" font-weight="600">
