@@ -32,12 +32,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShivangiAhuja&label=Profile%20Views&color=F472B6&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/ShivangiAhuja?label=Followers&style=flat-square&color=DB7093"/>
-  <img src="https://img.shields.io/github/stars/ShivangiAhuja?affiliations=OWNER&style=flat-square&color=F472B6"/>
-</p>
-
 ---
 
 ## ୨ৎ About Me
